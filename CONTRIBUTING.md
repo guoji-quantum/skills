@@ -41,7 +41,7 @@ Skill 是面向 Agent 的自然语言指令，合入 PR 前请在**真实 AI 客
 1. **正触发测试（Positive triggers）**：
    - 验证至少 3–5 条中英文真实用户提问能正确触发并加载该 Skill（含不直接提工具名/产品缩写但描述症状的提问）。
    - 示例（以 `gjq-quantum-runtime` 为例）：
-     - “帮我在天工量子云上看看现在哪个设备空闲。”
+     - “帮我在国基量子计算云平台上看看现在哪个设备空闲。”
      - “我有一条 28 比特高纠缠线路，先别提交，看看适合 MPS 还是全振幅模拟器。”
      - “Run a 2-qubit Bell state offline on FAS-LOCAL with seed 42.”
 2. **负触发测试（Negative triggers）**：

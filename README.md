@@ -5,7 +5,7 @@
 
 中文 | [English](README_en.md)
 
-面向[国基量子计算云平台（天工量子云）](https://www.tiangongqs.com/)与本地量子模拟器的官方 **Agent Skills** 集合，遵循 [Agent Skills 标准](https://agentskills.io/)，支持 Codex、Cursor、Claude Code、Antigravity、WorkBuddy 等主流 AI 客户端自动按需加载。
+面向[国基量子计算云平台](https://www.tiangongqs.com/)与本地量子模拟器的官方 **Agent Skills** 集合，遵循 [Agent Skills 标准](https://agentskills.io/)，支持 Codex、Cursor、Claude Code、Antigravity、WorkBuddy 等主流 AI 客户端自动按需加载。
 
 ---
 
@@ -13,11 +13,11 @@
 
 | Skill | 适用场景 | 配套组件 |
 | --- | --- | --- |
-| [`gjq-quantum-runtime`](skills/gjq-quantum-runtime/SKILL.md) | 驱动国基/天工量子云与离线本地模拟器 `FAS-LOCAL`：账号检查、线路后端推荐、MPS 风险预检、预转译、采样/期望值估计、作业查询与独占会话（Session）管理 | [gjq-runtime-mcp-server](https://github.com/guoji-quantum/gjq-runtime-mcp-server) |
+| [`gjq-quantum-runtime`](skills/gjq-quantum-runtime/SKILL.md) | 驱动[国基量子计算云平台](https://www.tiangongqs.com/)与离线本地模拟器 `FAS-LOCAL`：账号检查、线路后端推荐、MPS 风险预检、预转译、采样/期望值估计、作业查询与独占会话（Session）管理 | [gjq-runtime-mcp-server](https://github.com/guoji-quantum/gjq-runtime-mcp-server) |
 
 > [!TIP]
 > - 使用前，请先按 [gjq-runtime-mcp-server](https://github.com/guoji-quantum/gjq-runtime-mcp-server) 的配置说明连接 MCP 服务器。
-> - 仅在离线本地模拟器 `FAS-LOCAL`（≤ 20 比特）试跑无需认证；使用云端模拟器或真机时，请前往[国基量子云平台](https://www.tiangongqs.com/cloud/circuit)获取API Key。
+> - 仅在离线本地模拟器 `FAS-LOCAL`（≤ 20 比特）试跑无需认证；使用云端模拟器或真机时，请前往[国基量子计算云平台](https://www.tiangongqs.com/cloud/circuit)获取API Key。
 
 ---
 
@@ -148,7 +148,7 @@ git clone https://github.com/guoji-quantum/skills.git ~/.gemini/config/plugins/g
 **1. 查看可用设备与空闲队列**
 
 ```text
-帮我列出当前天工量子云可用的量子设备和模拟器，按空闲程度排序。
+帮我列出当前国基量子计算云平台可用的量子设备和模拟器，按空闲程度排序。
 ```
 
 **2. 离线本地试跑贝尔态**（无需 API Key）
@@ -174,7 +174,7 @@ git clone https://github.com/guoji-quantum/skills.git ~/.gemini/config/plugins/g
 - 🚧 `gjq-client-sdk`：面向纯 Python `gjq-client` SDK 开发的编写、调参与版本迁移 Skill
 - 🚧 `select-gjq-backend`：独立于 MCP 的通用线路后端选型与 MPS 收缩风险评估 Skill（MCP & Python SDK 通用）
 - 🚧 `gjq-hardware-optimization`：面向国基系列量子超导真机的转译映射与深度压缩优化
-- 🚧 `gjq-algorithm-workflows`：基于天工量子云与 Session 的 VQE / QAOA 迭代工作流
+- 🚧 `gjq-algorithm-workflows`：基于国基量子计算云平台与 Session 的 VQE / QAOA 迭代工作流
 
 ---
 
@@ -182,7 +182,7 @@ git clone https://github.com/guoji-quantum/skills.git ~/.gemini/config/plugins/g
 
 - MCP 服务器：[guoji-quantum/gjq-runtime-mcp-server](https://github.com/guoji-quantum/gjq-runtime-mcp-server)
 - 贡献指南：[CONTRIBUTING.md](CONTRIBUTING.md)
-- 国基量子云平台：<https://www.tiangongqs.com/cloud/circuit>
+- 国基量子计算云平台：<https://www.tiangongqs.com/cloud/circuit>
 - GJQ-Client 文档：<https://tiangongqs.com/docs/zh_CN/framework/index.html>
 
 ## 许可证

@@ -1,7 +1,7 @@
 {
   "name": "gjq-skills",
   "version": "0.1.0",
-  "description": "国基量子计算云平台与本地模拟器的 Agent Skills。Agent skills for GuoJi / Tiangong Quantum Cloud and local simulation workflows.",
+  "description": "国基量子计算云平台与本地模拟器的 Agent Skills。Agent skills for the GuoJi Quantum Computing Cloud Platform and local simulation workflows.",
   "author": {
     "name": "GuoJi Quantum"
   },
@@ -11,7 +11,7 @@
   "keywords": [
     "gjq",
     "guoji-quantum",
-    "tiangongqs",
+    "gjq-cloud",
     "quantum-computing",
     "quantum-workflows",
     "mcp",

@@ -5,7 +5,7 @@
 
 [中文](README.md) | English
 
-Official **Agent Skills** for the [GuoJi / Tiangong Quantum Cloud Platform](https://www.tiangongqs.com/) and offline local quantum simulation, following the [Agent Skills specification](https://agentskills.io/) for Codex, Cursor, Claude Code, Antigravity, WorkBuddy, and other compatible coding agents.
+Official **Agent Skills** for the [GuoJi Quantum Computing Cloud Platform](https://www.tiangongqs.com/) and offline local quantum simulation, following the [Agent Skills specification](https://agentskills.io/) for Codex, Cursor, Claude Code, Antigravity, WorkBuddy, and other compatible coding agents.
 
 ---
 
@@ -13,7 +13,7 @@ Official **Agent Skills** for the [GuoJi / Tiangong Quantum Cloud Platform](http
 
 | Skill | Useful for | Companion |
 | --- | --- | --- |
-| [`gjq-quantum-runtime`](skills/gjq-quantum-runtime/SKILL.md) | Driving GuoJi / Tiangong Quantum Cloud and offline `FAS-LOCAL` simulator: account checks, circuit-aware backend recommendation, MPS pre-flight guardrails, transpilation, Sampler/Estimator execution, job inspection, and Session management. | [gjq-runtime-mcp-server](https://github.com/guoji-quantum/gjq-runtime-mcp-server) |
+| [`gjq-quantum-runtime`](skills/gjq-quantum-runtime/SKILL.md) | Driving the [GuoJi Quantum Computing Cloud Platform](https://www.tiangongqs.com/) and offline `FAS-LOCAL` simulator: account checks, circuit-aware backend recommendation, MPS pre-flight guardrails, transpilation, Sampler/Estimator execution, job inspection, and Session management. | [gjq-runtime-mcp-server](https://github.com/guoji-quantum/gjq-runtime-mcp-server) |
 
 > [!TIP]
 > - Connect [gjq-runtime-mcp-server](https://github.com/guoji-quantum/gjq-runtime-mcp-server) before getting started.
@@ -148,7 +148,7 @@ Once installed with the MCP server connected, copy any prompt below to verify `g
 **1. List available backends by queue depth**
 
 ```text
-List all currently available Tiangong Quantum Cloud QPUs and simulators, sorted by least busy.
+List all currently available GuoJi Quantum Cloud QPUs and simulators, sorted by least busy.
 ```
 
 **2. Run an offline Bell state** (no API key required)
@@ -174,7 +174,7 @@ Do not submit yet — evaluate which backend fits this OpenQASM 2.0 circuit and 
 - 🚧 `gjq-client-sdk`: Pure-Python `gjq-client` SDK development, tuning, and version migration skill
 - 🚧 `select-gjq-backend`: Standalone backend selection & MPS contraction risk advisor (shared by MCP and Python SDK users)
 - 🚧 `gjq-hardware-optimization`: Transpilation, layout selection, and depth reduction for GuoJi-series superconducting QPUs
-- 🚧 `gjq-algorithm-workflows`: Iterative VQE / QAOA workflows over Tiangong Cloud Sessions
+- 🚧 `gjq-algorithm-workflows`: Iterative VQE / QAOA workflows over GuoJi Quantum Cloud Sessions
 
 ---
 

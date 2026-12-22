@@ -1,15 +1,15 @@
 ---
 name: gjq-quantum-runtime
 description: >-
-  通过 gjq-runtime MCP 服务器驱动国基量子计算云平台（天工量子云 / tiangongqs.com）与离线本地模拟器
+  通过 gjq-runtime MCP 服务器驱动国基量子计算云平台与离线本地模拟器
   FAS-LOCAL，完成账号检查与配置、线路后端推荐、MPS 风险预检、预转译、采样/期望值估计、作业查询与独占会话（Session）管理。
-  Drive the GuoJi / CETC-ICQ Tiangong Quantum Cloud Platform and offline FAS-LOCAL simulator via
-  the gjq-runtime MCP server. Use when the user wants to configure a GJQ/Tiangong API key,
+  Drive the GuoJi / CETC-ICQ Quantum Computing Cloud Platform and offline FAS-LOCAL simulator via
+  the gjq-runtime MCP server. Use when the user wants to configure a GJQ Quantum Cloud API key,
   list or choose quantum backends (FAS-LOCAL, FAS-CPU/GPU, SAS-CPU/GPU, MPS, Guoji04/Guoji08, Baihua),
   check MPS workload guardrails or presets, transpile OpenQASM 2.0 circuits, run Sampler/Estimator jobs,
   manage cloud Sessions, or inspect job results — even when no tool name is mentioned.
-  不适用于 IBM Quantum、qiskit-ibm-runtime 或与国基/天工云及 FAS-LOCAL 无关的纯本地 Qiskit 教学问题。
-  Not for IBM Quantum, qiskit-ibm-runtime, or generic Qiskit tasks unrelated to GJQ/Tiangong or FAS-LOCAL.
+  不适用于 IBM Quantum、qiskit-ibm-runtime 或与国基量子计算云平台及 FAS-LOCAL 无关的纯本地 Qiskit 教学问题。
+  Not for IBM Quantum, qiskit-ibm-runtime, or generic Qiskit tasks unrelated to GuoJi Quantum Cloud or FAS-LOCAL.
 ---
 
 # GJQ Quantum Runtime（国基量子运行时）
