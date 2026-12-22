@@ -1,0 +1,18 @@
+{
+  "name": "gjq-skills",
+  "displayName": "GuoJi Quantum AI Skills",
+  "description": "国基量子计算云平台（天工量子云）与离线本地模拟器 FAS-LOCAL 的 Agent Skills。Agent skills for GuoJi / Tiangong Quantum Cloud and offline FAS-LOCAL simulation workflows.",
+  "logo": "assets/logo.svg",
+  "version": "0.1.0",
+  "author": {
+    "name": "GuoJi Quantum",
+    "url": "https://www.tiangongqs.com"
+  },
+  "homepage": "https://github.com/guoji-quantum/skills",
+  "repository": "https://github.com/guoji-quantum/skills",
+  "suggestedPrompts": [
+    "帮我列出当前天工量子云可用的量子设备和模拟器，按空闲程度排序",
+    "先别提交，帮我评估这条 OpenQASM 2.0 线路适合哪个后端，并检查有没有 MPS 风险",
+    "用离线本地模拟器 FAS-LOCAL 跑一个贝尔态线路，采样 256 次"
+  ]
+}

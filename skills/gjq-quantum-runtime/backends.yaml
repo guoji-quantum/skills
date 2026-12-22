@@ -1,0 +1,149 @@
+# GuoJi Quantum Backend Capability Registry (国基量子后端能力注册表)
+#
+# Use this file for fast coarse filtering. Always verify live available_qubits,
+# operational status, and pending_jobs via list_backends or recommend_backend,
+# and check gjq://guide for the server's runtime-reported constraints.
+
+backends:
+  - id: FAS-LOCAL
+    kind: local-full-amplitude-simulator
+    offline: true
+    simulator: true
+    qubits_range: [1, 20]
+    shots_range:
+      sampler: [1, 100000]
+      estimator: [1, 100000]
+    requires_measure: true
+    rejects_circuit_ops: [reset, post_measurement_ops, ControlFlowOp]
+    estimator_paulis: [I, Z]
+    allows_pure_identity_observable: false
+    supports_named_observables: false
+    supports_shots_zero: false
+    supports_session: false
+    optional_params: [local_seed, local_engine]
+    forbidden_params: [simulator_config, amplitude_index, session_id]
+    reference: references/observables.md
+
+  - id: FAS-CPU
+    kind: cloud-full-amplitude-simulator
+    offline: false
+    simulator: true
+    qubits_source: live-list_backends
+    requires_measure: true
+    estimator_paulis: [I, Z]
+    allows_pure_identity_observable: false
+    supports_named_observables: false
+    supports_shots_zero: false
+    supports_session: false
+    forbidden_params: [local_seed, local_engine, simulator_config, amplitude_index]
+    reference: references/observables.md
+
+  - id: FAS-GPU
+    kind: cloud-full-amplitude-simulator
+    offline: false
+    simulator: true
+    qubits_source: live-list_backends  # Typically up to ~32 qubits; verify live
+    requires_measure: true
+    estimator_paulis: [I, Z]
+    allows_pure_identity_observable: false
+    supports_named_observables: false
+    supports_shots_zero: false
+    supports_session: false
+    forbidden_params: [local_seed, local_engine, simulator_config, amplitude_index]
+    notes: Preferred over MPS for <= 32 qubits with deep/non-local entanglement or many 3+ qubit gates.
+    reference: references/mps-guide.md
+
+  - id: SAS-CPU
+    kind: cloud-single-amplitude-simulator
+    offline: false
+    simulator: true
+    qubits_source: live-list_backends
+    requires_measure_for_estimator: true
+    estimator_paulis: [I, Z]
+    allows_pure_identity_observable: false
+    supports_named_observables: false
+    supports_shots_zero: false
+    required_params: [amplitude_index]
+    amplitude_index_rule: "Single-element int list [k] with 0 <= k < 2**num_qubits."
+    forbidden_params: [local_seed, local_engine, simulator_config]
+    reference: references/observables.md
+
+  - id: SAS-GPU
+    kind: cloud-single-amplitude-simulator
+    offline: false
+    simulator: true
+    qubits_source: live-list_backends
+    requires_measure_for_estimator: true
+    estimator_paulis: [I, Z]
+    allows_pure_identity_observable: false
+    supports_named_observables: false
+    supports_shots_zero: false
+    required_params: [amplitude_index]
+    amplitude_index_rule: "Single-element int list [k] with 0 <= k < 2**num_qubits."
+    forbidden_params: [local_seed, local_engine, simulator_config]
+    reference: references/observables.md
+
+  - id: MPS
+    kind: cloud-mps-simulator
+    offline: false
+    simulator: true
+    qubits_range: [2, 1000]
+    shots_range:
+      sampler: [1, 1000000]
+      estimator: [0, 1000000]
+    requires_measure_for_estimator: false
+    rejects_circuit_ops: [post_measurement_ops]
+    estimator_paulis: [I, X, Y, Z]
+    allows_pure_identity_observable: true
+    supports_named_observables: true
+    supports_shots_zero: true  # Estimator only
+    supports_session: true
+    required_params: [simulator_config]
+    presets: [fast, balanced, accurate, expert]
+    forbidden_params: [local_seed, local_engine, amplitude_index]
+    reference: references/mps-guide.md
+
+  - id: Guoji04 / Guoji08
+    kind: superconducting-qpu
+    offline: false
+    simulator: false
+    qubits_source: live-list_backends
+    requires_measure_for_estimator: false  # Auto-normalizes terminal measurements
+    estimator_paulis: [I, X, Y, Z]
+    allows_pure_identity_observable: true
+    supports_named_observables: true
+    supports_shots_zero: false
+    supports_session: true  # Verify job_mode in live list_backends
+    forbidden_params: [local_seed, local_engine, simulator_config, amplitude_index]
+    reference: references/hardware-and-transpile.md
+
+  - id: Baihua
+    kind: superconducting-qpu
+    offline: false
+    simulator: false
+    qubits_source: live-list_backends
+    estimator_paulis: [I, Z]
+    allows_pure_identity_observable: false
+    supports_named_observables: false
+    supports_shots_zero: false
+    forbidden_params: [local_seed, local_engine, simulator_config, amplitude_index]
+    reference: references/hardware-and-transpile.md
+
+mps_guardrails:
+  note: >-
+    recommend_backend estimates these from source OpenQASM 2.0 before transpilation;
+    the SDK enforces the same thresholds on compiled steps right before cloud submission.
+  hard_blocks:
+    gate_count_gte: 100000
+    post_measurement_ops_on_same_qubit: true
+  warnings:
+    high_gate_count:
+      gate_count_gte: 50000
+    wide_circuit_depth:
+      num_qubits_gte: 100
+      compute_depth_gt: 20
+    high_entanglement_or_3q:
+      three_plus_qubit_gates_gte: 100
+      or_entangling_depth_gt: 100
+      and_non_local_gates_gte: 500
+      prefer_fas_when_num_qubits_lte: 32

@@ -1,0 +1,14 @@
+{
+  "name": "guoji-quantum",
+  "owner": {
+    "name": "GuoJi Quantum"
+  },
+  "plugins": [
+    {
+      "name": "gjq-skills",
+      "source": "./",
+      "description": "国基量子计算云平台与本地模拟器的 Agent Skills。Agent skills for GuoJi / Tiangong Quantum Cloud and local simulation workflows.",
+      "version": "0.1.0"
+    }
+  ]
+}

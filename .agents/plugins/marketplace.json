@@ -1,0 +1,20 @@
+{
+  "name": "guoji-quantum",
+  "interface": {
+    "displayName": "GuoJi Quantum AI Skills"
+  },
+  "plugins": [
+    {
+      "name": "gjq-skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/guoji-quantum/skills.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
