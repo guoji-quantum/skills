@@ -1,15 +1,9 @@
-<p>
-  <a href="https://www.tiangongqs.com/"><img src="assets/logo-guoji-quantum.png" alt="CETC 国基量子" height="40"></a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.tiangongqs.com/cloud/circuit"><img src="assets/logo-quantum-cloud.png" alt="量子计算云平台" height="40"></a>
-</p>
-
 # GuoJi Quantum AI Skills
-
-中文 | [English](README_en.md)
 
 [![License Apache 2.0](https://img.shields.io/badge/License-Apache--2.0-green)](LICENSE)
 [![Agent Skills Spec](https://img.shields.io/badge/Agent%20Skills-Specification-blue)](https://agentskills.io)
+
+中文 | [English](README_en.md)
 
 面向[国基量子计算云平台（天工量子云）](https://www.tiangongqs.com/)与本地量子模拟器的官方 **Agent Skills** 集合，遵循 [Agent Skills 标准](https://agentskills.io/)，支持 Codex、Cursor、Claude Code、Antigravity、WorkBuddy 等主流 AI 客户端自动按需加载。
 
@@ -197,3 +191,9 @@ git clone https://github.com/guoji-quantum/skills.git ~/.gemini/config/plugins/g
 ## 许可证
 
 本项目基于 [Apache License 2.0](LICENSE) 许可。
+
+<p>
+  <a href="https://www.tiangongqs.com/"><img src="assets/logo-guoji-quantum.png" alt="CETC 国基量子" height="40"></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.tiangongqs.com/cloud/circuit"><img src="assets/logo-quantum-cloud.png" alt="量子计算云平台" height="40"></a>
+</p>
