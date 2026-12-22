@@ -1,15 +1,9 @@
-<p>
-  <a href="https://www.tiangongqs.com/"><img src="assets/logo-guoji-quantum.png" alt="CETC GuoJi Quantum" height="40"></a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.tiangongqs.com/cloud/circuit"><img src="assets/logo-quantum-cloud.png" alt="Quantum Computing Platform" height="40"></a>
-</p>
-
 # GuoJi Quantum AI Skills
-
-[中文](README.md) | English
 
 [![License Apache 2.0](https://img.shields.io/badge/License-Apache--2.0-green)](LICENSE)
 [![Agent Skills Spec](https://img.shields.io/badge/Agent%20Skills-Specification-blue)](https://agentskills.io)
+
+[中文](README.md) | English
 
 Official **Agent Skills** for the [GuoJi / Tiangong Quantum Cloud Platform](https://www.tiangongqs.com/) and offline local quantum simulation, following the [Agent Skills specification](https://agentskills.io/) for Codex, Cursor, Claude Code, Antigravity, WorkBuddy, and other compatible coding agents.
 
@@ -22,8 +16,8 @@ Official **Agent Skills** for the [GuoJi / Tiangong Quantum Cloud Platform](http
 | [`gjq-quantum-runtime`](skills/gjq-quantum-runtime/SKILL.md) | Driving GuoJi / Tiangong Quantum Cloud and offline `FAS-LOCAL` simulator: account checks, circuit-aware backend recommendation, MPS pre-flight guardrails, transpilation, Sampler/Estimator execution, job inspection, and Session management. | [gjq-runtime-mcp-server](https://github.com/guoji-quantum/gjq-runtime-mcp-server) |
 
 > [!TIP]
-> - Connect [gjq-runtime-mcp-server](https://github.com/guoji-quantum/gjq-runtime-mcp-server) before using `gjq-quantum-runtime`.
-> - Offline prototyping on `FAS-LOCAL` (<= 20 qubits) requires no account; obtain an API key from the [GuoJi Quantum Cloud Platform](https://www.tiangongqs.com/cloud/circuit) to run cloud simulators or superconducting QPUs.
+> - Connect [gjq-runtime-mcp-server](https://github.com/guoji-quantum/gjq-runtime-mcp-server) before getting started.
+> - Offline prototyping on `FAS-LOCAL` (<= 20 qubits) requires no authentication; obtain an API key from the [GuoJi Quantum Cloud Platform](https://www.tiangongqs.com/cloud/circuit) to run cloud simulators or superconducting QPUs.
 
 ---
 
@@ -36,9 +30,6 @@ Install with the [skills CLI](https://github.com/vercel-labs/skills):
 ```bash
 # Install all skills in this repository
 npx skills add guoji-quantum/skills
-
-# Install a single skill
-npx skills add guoji-quantum/skills --skill gjq-quantum-runtime
 
 # Update installed skills
 npx skills update
@@ -197,3 +188,9 @@ Do not submit yet — evaluate which backend fits this OpenQASM 2.0 circuit and 
 ## License
 
 Apache License 2.0 — see [LICENSE](LICENSE).
+
+<p>
+  <a href="https://www.tiangongqs.com/"><img src="assets/logo-guoji-quantum.png" alt="CETC GuoJi Quantum" height="40"></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.tiangongqs.com/cloud/circuit"><img src="assets/logo-quantum-cloud.png" alt="Quantum Computing Platform" height="40"></a>
+</p>

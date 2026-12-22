@@ -16,8 +16,8 @@
 | [`gjq-quantum-runtime`](skills/gjq-quantum-runtime/SKILL.md) | 驱动国基/天工量子云与离线本地模拟器 `FAS-LOCAL`：账号检查、线路后端推荐、MPS 风险预检、预转译、采样/期望值估计、作业查询与独占会话（Session）管理 | [gjq-runtime-mcp-server](https://github.com/guoji-quantum/gjq-runtime-mcp-server) |
 
 > [!TIP]
-> - 使用 `gjq-quantum-runtime` 前，请先按 [gjq-runtime-mcp-server](https://github.com/guoji-quantum/gjq-runtime-mcp-server) 的配置说明连接 MCP 服务器。
-> - 仅在离线本地模拟器 `FAS-LOCAL`（≤ 20 比特）试跑无需账号；使用云端模拟器或真机时，请前往[国基量子云平台](https://www.tiangongqs.com/cloud/circuit)获取 API Key。
+> - 使用前，请先按 [gjq-runtime-mcp-server](https://github.com/guoji-quantum/gjq-runtime-mcp-server) 的配置说明连接 MCP 服务器。
+> - 仅在离线本地模拟器 `FAS-LOCAL`（≤ 20 比特）试跑无需认证；使用云端模拟器或真机时，请前往[国基量子云平台](https://www.tiangongqs.com/cloud/circuit)获取API Key。
 
 ---
 
@@ -30,9 +30,6 @@
 ```bash
 # 安装仓库内的全部 Skill
 npx skills add guoji-quantum/skills
-
-# 仅安装指定 Skill
-npx skills add guoji-quantum/skills --skill gjq-quantum-runtime
 
 # 更新已安装的 Skill
 npx skills update
